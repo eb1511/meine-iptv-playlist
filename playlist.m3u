@@ -1,0 +1,8 @@
+#EXTM3U
+
+# Deutschland
+#EXTINF:-1 group-title="Deutschland",Das Erste
+https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
+
+#EXTINF:-1 group-title="Deutschland",ARD Alpha
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
